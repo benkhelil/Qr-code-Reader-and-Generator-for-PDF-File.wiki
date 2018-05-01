@@ -28,39 +28,39 @@ In our case, we will rely on the transmission of information to ensure very good
 ### Generate QR code
 You can add Informations manually or automatically by using saved models
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/2.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/2.png)
 Click on "Generate QRcode"
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/4.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/4.png)
 
 ### Read a QR code
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/6.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/6.png)
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/7.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/7.png)
 
 ### Read a PDF file in order to add a QR code on it
 Select "Ajouter le QR à un fichier"
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/8.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/8.png)
 click on "choisir un fichier"
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/9.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/9.png)
 
 Select a file and choose the page that you want the qr code appears on (in our example is page number 6).
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/10.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/10.png)
 
 Click on "suivant" and enter informations to put on the QR code, then click on "generate QR code"
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/11.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/11.png)
 
 Click on "Générer le fichier PDF"
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/13.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/13.png)
 
 Finally the QR code is added to our pdf file in page 6.
 
-![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-Files/blob/master/img/12.png)
+![](https://github.com/benkhelil/Qr-code-Reader-and-Generator-for-PDF-File/blob/master/img/12.png)
 
 Thank you!
